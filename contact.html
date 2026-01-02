@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Contact | Studio Arsitektur</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<nav class="navbar scrolled">
+    <div class="logo">STUDIO ARSITEKTUR</div>
+
+    <ul class="menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="projects.html">Proyek</a></li>
+        <li><a href="about.html">Tentang</a></li>
+        <li><a href="contact.html">Kontak</a></li>
+    </ul>
+</nav>
+<script>
+const params = new URLSearchParams(window.location.search);
+if (params.get("status") === "success") {
+    alert("Pesan berhasil dikirim. Terima kasih 🙏");
+}
+if (params.get("status") === "error") {
+    alert("Gagal mengirim pesan. Silakan coba lagi.");
+}
+</script>
+
+<section class="contact">
+    <div class="contact-container">
+
+        <!-- HEADER -->
+        <div class="contact-header">
+            <h1>Contact</h1>
+            <p>Diskusikan proyek Anda bersama kami</p>
+        </div>
+
+        <!-- CONTENT -->
+        <div class="contact-content">
+
+            <!-- INFO -->
+            <div class="contact-info">
+                <h3>Studio Arsitektur</h3>
+                <p>
+                    Jl. Contoh Alamat No. 12<br>
+                    Denpasar, Bali<br><br>
+
+                    Email: studio@arsitektur.com<br>
+                    Telp: +62 812 3456 7890
+                </p>
+            </div>
+
+            <!-- FORM (SIAP PHP) -->
+           <form class="contact-form" action="send.php" method="POST">
+    <input type="text" name="name" placeholder="Nama Lengkap" required>
+    <input type="email" name="email" placeholder="Email" required>
+    <input type="text" name="project" placeholder="Jenis Proyek">
+    <input type="text" name="phone" placeholder="No WhatsApp" required>
+    <textarea name="message" placeholder="Ceritakan kebutuhan proyek Anda..." required></textarea>
+    <button type="submit">Kirim Pesan</button>
+    
+</form>
+
+
+
+        </div>
+
+        <!-- MAP -->
+        <div class="contact-map">
+            <iframe
+                src="https://www.google.com/maps?q=Denpasar,Bali&output=embed"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+        </div>
+
+    </div>
+</section>
+
+</body>
+</html>

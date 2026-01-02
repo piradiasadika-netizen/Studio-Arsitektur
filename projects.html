@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Proyek | Studio Arsitektur</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav class="navbar">
+    <div class="logo">STUDIO ARSITEKTUR</div>
+    <ul class="menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="projects.html">Proyek</a></li>
+        <li><a href="about.html">Tentang</a></li>
+        <li><a href="contact.html">Kontak</a></li>
+    </ul>
+</nav>
+
+<section class="projects">
+    <h1>Proyek Kami</h1>
+
+    <div class="project-grid">
+        <div class="project-card">
+            <img src="css/assets/project1.jpg">
+            <div class="overlay">Rumah Modern</div>
+        </div>
+
+        <div class="project-card">
+            <img src="css/assets/project2.jpg">
+            <div class="overlay">Villa Tropis</div>
+        </div>
+
+        <div class="project-card">
+            <img src="css/assets/project3.jpg">
+            <div class="overlay">Gedung Kantor</div>
+        </div>
+    </div>
+</section>
+
+
+<script>
+window.addEventListener('scroll', () => {
+  document.querySelector('.navbar')
+    .classList.toggle('scrolled', window.scrollY > 80);
+});
+</script>
+
+</body>
+</html>
